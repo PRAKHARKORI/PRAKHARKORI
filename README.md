@@ -14,17 +14,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# Hi there, I'm Prakhar Kori 👋
+# Hi, I'm Prakhar Kori 👋
+**MBA Candidate | Financial Analyst | Data-Driven Operations**
 
-**Who am I?**  
-I am a Computer Science Engineering graduate currently pursuing my MBA at MNIT Jaipur. As a Financial Analyst & Management Trainee, I specialize in bridging the gap between technical data analysis and strategic business operations (Finance & Supply Chain).
+I am a Computer Science Engineer currently pursuing my MBA at MNIT Jaipur. My expertise lies at the intersection of data analytics, finance, and operations. I specialize in leveraging technical tools to build financial models, optimize supply chains, and drive strategic, data-backed business decisions.
 
-**What am I currently working on?**  
-- 📊 **Business Analytics:** Developing financial models, demand forecasting, and variance analysis to reduce operational costs.
-- 📈 **Data Visualization:** Designing interactive Power BI dashboards to track supply chain bottlenecks, workforce metrics, and operational KPIs.
-- 🤖 **Tech Projects:** Building Python-based solutions, ranging from inventory optimization models to a CNN-based Gesture Recognition game.
+### 💡 Professional Focus & Recent Work
+- **Business & Operations Analytics:** Developing financial models, demand forecasting, and variance analysis to optimize processes, reduce operational costs, and improve reporting accuracy.
+- **Data Visualization:** Designing interactive Power BI dashboards to track key metrics like supply chain bottlenecks, inventory turnover, and workforce analytics.
+- **Predictive Modeling & Automation:** Using Python to automate daily financial reporting workflows and build historical data forecasting models for inventory optimization.
+- **Applied AI:** Developing computer vision applications, including a 98% accurate gesture-recognition CNN model.
 
-**What tools do I use?**  
-- **Data & BI:** Advanced Excel (Power Query, Macros), Microsoft Power BI, SQL
-- **Programming & Analytics:** Python, Pandas, NumPy, Matplotlib, Seaborn, Statsmodels, Jupyter
-- **Machine Learning & AI:** OpenCV, MediaPipe, CNNs.
+### 🛠️ Technical Arsenal
+- **Data & BI:** Microsoft Power BI, Advanced Excel (Power Query, Macros), SQL
+- **Programming & Analysis:** Python, Pandas, NumPy, Statsmodels, Matplotlib, Seaborn, Jupyter
+- **Core Business Skills:** Financial Modeling, Variance Analysis, Supply Chain Analytics, Risk Assessment, KPI Reporting
+
+### 📫 Get in Touch
+- **Email:** [prakharkori2001@email.com](mailto:prakharkori2001@email.com).
