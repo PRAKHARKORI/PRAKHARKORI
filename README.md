@@ -31,4 +31,6 @@ I am a Computer Science Engineer currently pursuing my MBA at MNIT Jaipur. My ex
 - **Core Business Skills:** Financial Modeling, Variance Analysis, Supply Chain Analytics, Risk Assessment, KPI Reporting
 
 ### 📫 Get in Touch
-- **Email:** [prakharkori2001@email.com](mailto:prakharkori2001@email.com).
+- **Email:** [prakharkori2001@email.com](mailto:prakharkori2001@email.com),
+- **Email:** [2025pbm5032@mnit.ac.in](mailto:2025pbm5032@mnit.ac.in), 
+ 
